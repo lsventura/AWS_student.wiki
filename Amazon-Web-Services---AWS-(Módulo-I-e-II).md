@@ -1,6 +1,6 @@
 # Guia de estudo para certificação AWS
 
-# Módulo I
+# Módulo I - Introdução a AWS
 
 Para entender a arquitetura AWS, precisamos entender alguns conceitos básicos da computação
 
@@ -64,7 +64,7 @@ Essa flexibilidade oferece mais tempo para experimentar e inovar. Ao fazer a com
 5. **Implantação a nível global:** A presença global da Nuvem AWS permite que vocês implantem para clientes em todo o mundo rapidamente, ao mesmo tempo em que oferece baixa latência. Isso significa que, mesmo se você estiver localizado em uma parte do mundo diferente de seus clientes, os clientes poderão acessar suas aplicações com atrasos mínimos.
 
 
-# Módulo II
+# Módulo II - Computação na Nuvem
 
 ## Tipos de instância do Amazon EC2
 Os tipos de instância do Amazon EC2 são otimizados para tarefas diferentes, ao selecionar um tipo de instância, considere as necessidades específicas de suas cargas de trabalho e aplicações. Isso pode incluir requisitos para recursos de computação, memória ou armazenamento.
